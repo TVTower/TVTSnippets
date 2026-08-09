@@ -1,0 +1,9 @@
+*.exe
+*.bak
+*.app
+*.bmx/
+*.vscode/
+log.*.txt
+.DS_Store
+*.ffs_db
+.project
