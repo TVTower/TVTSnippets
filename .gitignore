@@ -1,3 +1,6 @@
+!*.bmx
+snippets/
+
 *.exe
 *.bak
 *.app
